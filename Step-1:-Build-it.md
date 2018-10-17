@@ -76,9 +76,11 @@ Next, layout all the boards you'll want to mount on the base- the raspberry pi, 
 
 ![arrange your boards](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/arrange_boards.gif?raw=true)
 
-With a marker, map out where the screwholes should go and drill. We recommend placing the raspberry pi by the front of the car and the servo hat close to the larger hole with the cables so its easier to wire. Screw down each board with appropriately sized machine screws and nuts to secure them. We used `this set of screws <>_`.
+With a marker, map out where the screwholes should go and drill. We recommend placing the raspberry pi by the front of the car and the servo hat close to the larger hole with the cables so its easier to wire. Screw down each board with appropriately sized machine screws and nuts to secure them. We used a screw set like [this](https://www.google.com/aclk?sa=L&ai=DChcSEwjK0IO91ozeAhUEquwKHQLoB8QYABABGgJwag&sig=AOD64_3oV4febQ5xuSZWz6VV1JGLMM8nmQ&ctype=5&q=&ved=0ahUKEwjK2P281ozeAhWRHXwKHfP4AL8Q9aACCDQ&adurl=).
 
 ![drill component holes](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/drill_component_holes.jpg?raw=true)
+
+Secure your base with all the components screwed in place onto the rc car body's pegs with the hairpin like pins you removed earlier. To get all the components ready to wire, we glued on a tiny breadboard in a corner of the base. 
 
 ## Step 2: Wiring
 
@@ -101,7 +103,11 @@ Download the roll bar cage stl files and print. They should take ~3-4 hours for 
 
 You'll notice that there are some slits on the sides and tops of the roll bars. You can squeeze the solar panel and acrylic panels in these slits if you've chosen to go with these components. You should now have a body that looks like this:
 
-![acrylic solar top](https://hackster.imgix.net/uploads/attachments/593350/top_GqQK7Y8JdE.gif)
+![acrylic solar top](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/top_acrylic_solar.png?raw=true)
+
+and like this:
+
+![inside acrylic solar top](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/inside_acrylic_solar.png?raw=true)
 
 If you've skipped those pieces, you can simply bolt down each leg of the roll bars to the acrylic base. Line up the roll bars, mark the screw holes, drill, and screw in place.
 
