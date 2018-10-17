@@ -54,33 +54,46 @@ Cut the 12X12 panel into three pieces- one large piece in the center and two equ
 
 These dimensions are assuming you are using a solar panel with dimensions of 170 X 200 X 3mm. The LitteBug roll cage has been designed with these dimensions in mind. If you choose to go with a solar panel of a different dimension, you can modify the roll cage file accordingly.
 
-<picture>
+![measure against solar panel](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/measure_against_panel.jpg?raw=true)
 
 For cardboard panel:
 Using some nose pliers, remove the hardware on the clipboard. Shorten the height of the clipboard to accommodate the longest length of your rc car base. The width of a standard clipboard should be wide enough to fit the roll bar cage snuggly. If this is not the case, you can modify the roll cage file accordingly.
 
+![cardboard base version](https://hackster.imgix.net/uploads/attachments/577534/image_from_ios_(1)_rlysz77X9v.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
+
 Remove the decorative top of your rc car. Usually this is secured by some pins - keep these around to secure the
-platform and electronics to the car later. Your car should have four pegs used to secure the decorative top. Trace the location of these pegs onto the large cardboard/ acrylic base for your car and drill appropriately sized holes. Check to see if your base fits correctly onto the car. You can secure the board down later using the pins you saved earlier.
+platform and electronics to the car later. Your car should have four pegs used to secure the decorative top. Trace the location of these pegs onto the large cardboard/ acrylic base for your car and drill appropriately sized holes. 
+
+![drill peg holes](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/drill_peg_holes.jpg?raw=true)
+
+Check to see if your base fits correctly onto the car. You can secure the board down later using the pins you saved earlier.
+
+![mount](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/mount.jpg?raw=true)
 
 Identify your car's ESC- looks like a large heatsink with a switch and two cables (normally colored red, white, and black). Detach the two cables from the ESC and mark on your base the approximate location. Drill a hole large enough to pull these two cables through to the other side of the base- you'll connect these cables to the servo hat later to control the rc car.
 
-Next, layout all the boards you'll want to mount on the base- the raspberry pi, servo hat, and extra sensors( solar controller, powerboost 500, and battery). With a marker, map out where the screwholes should go and drill. We recommend placing the raspberry pi by the front of the car and the servo hat close to the larger hole with the cables so its easier to wire. Screw down each board with appropriately sized machine screws and nuts to secure them. We used `this set of screws <>_`.
+Next, layout all the boards you'll want to mount on the base- the raspberry pi, servo hat, and extra sensors( solar controller, powerboost 500, and battery).
 
-<picture>
+![arrange your boards](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/arrange_boards.gif?raw=true)
+
+With a marker, map out where the screwholes should go and drill. We recommend placing the raspberry pi by the front of the car and the servo hat close to the larger hole with the cables so its easier to wire. Screw down each board with appropriately sized machine screws and nuts to secure them. We used `this set of screws <>_`.
+
+![drill component holes](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/drill_component_holes.jpg?raw=true)
 
 ## Step 2: Wiring
 
 The PCA9685 servo motor driver board is I2C controlled. Connect the VCC and GND to a ground pin and 5V pin on the pi. Connect the SDA and SCL pins to the corresponding SDA and SCL pins on the pi (GPIO Pin 2 and GPIO pin 3 respectively). Then take the two wires from the rc car and plug them into the servo board. You should use channels 0 and 1 (printed on the board). Sometimes the colors match exactly -follow that pattern if that's the case. Otherwise, the darkest color is typically the ground pin which should be matched up to the darkest color on the servo board. Plug in the 20 Kg servo into channel 2 in the same manner.
 
-<picture>
+![servos](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/servo_hat_bb.png?raw=true)
 
 If you've included the extra sensors, follow this wiring diagram to plug them all together.
 
+![litterbug sensors](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/LitterBug_sensors_bb.png?raw=true)
 <picture>
 
 Also, if you've decided to go solar for the pi, follow this diagram for solar power wiring.
 
-<picture>
+![solar raspi](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/solar_raspi.jpg?raw=true)
 
 ## Step 3: 3D printed components
 
