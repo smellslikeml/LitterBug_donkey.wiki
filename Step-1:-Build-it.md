@@ -24,7 +24,7 @@ This guide is a modification of the original [donkeycar build docs](https://docs
 * [PIR motion sensor](https://www.adafruit.com/product/189)
 
 **Materials:**
-* Plenty of breadboard cables, solder + soldering iron, machine screws (3mm and smaller), and metal wire
+* Plenty of breadboard cables, solder + soldering iron, machine screws (3mm and 2.5mm), and metal wire
 * metal rod
 * 3D printer
 * One 12X12 acrylic panel (sturdier, more aesthetic) or cardboard clip board (cheaper, easier to drill)
@@ -76,7 +76,7 @@ Next, layout all the boards you'll want to mount on the base- the raspberry pi, 
 
 ![arrange your boards](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/arrange_boards.gif?raw=true)
 
-With a marker, map out where the screwholes should go and drill. We recommend placing the raspberry pi by the front of the car and the servo hat close to the larger hole with the cables so its easier to wire. Screw down each board with appropriately sized machine screws and nuts to secure them. We used a screw set like [this](https://www.google.com/aclk?sa=L&ai=DChcSEwjK0IO91ozeAhUEquwKHQLoB8QYABABGgJwag&sig=AOD64_3oV4febQ5xuSZWz6VV1JGLMM8nmQ&ctype=5&q=&ved=0ahUKEwjK2P281ozeAhWRHXwKHfP4AL8Q9aACCDQ&adurl=).
+With a marker, map out where the screwholes should go and drill. We recommend placing the raspberry pi by the front of the car and the servo hat close to the larger hole with the cables so its easier to wire. Screw down each board with appropriately sized machine screws and nuts to secure them. We used a screw set like [this](https://www.google.com/aclk?sa=L&ai=DChcSEwjK0IO91ozeAhUEquwKHQLoB8QYABABGgJwag&sig=AOD64_3oV4febQ5xuSZWz6VV1JGLMM8nmQ&ctype=5&q=&ved=0ahUKEwjK2P281ozeAhWRHXwKHfP4AL8Q9aACCDQ&adurl=). Use the 2.5mm screws for all the boards. 
 
 ![drill component holes](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/drill_component_holes.jpg?raw=true)
 
@@ -111,7 +111,7 @@ and like this:
 
 If you've skipped those pieces, you can simply bolt down each leg of the roll bars to the acrylic/cardboard base. 
 
-Line up the roll bars, mark the screw holes, drill, and screw in place.
+Line up the roll bars, mark the screw holes, drill, and screw in place using 3mm size screws.
 
 Next, print all the components for the scoop, which are the rest of the files in the [cadfiles directory](https://github.com/mayorquinmachines/LitterBug_donkey/tree/dev/cadfiles). The scoop file takes the longest, so save that one for overnight! Print the bumper and arms with supports. You can clean off the extra material with pliers or chisel it away with a Dremel tool.
 
