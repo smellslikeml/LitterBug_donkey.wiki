@@ -7,3 +7,5 @@ The LitterBug is a "WALL-E" inspired rover designed to pick up small pieces of t
 Drive the LitterBug manually to practice and train it to pick up trash and deploy it for autonomous clean up.
 
 To recreate this project, follow this wiki guide.
+
+_Still under construction! :)_
