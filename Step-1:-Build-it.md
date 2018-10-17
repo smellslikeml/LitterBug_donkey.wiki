@@ -99,9 +99,9 @@ Also, if you've decided to go solar for the pi, follow this diagram for solar po
 
 ## Step 3: 3D printed components
 
-Download the roll bar cage stl files and print. They should take ~3-4 hours for the front piece, 2-3 hours for the back so we recommend printing overnight. We also recommend printing with supports for the front piece, skip it for the back piece. PETG is a good choice for the filament as it can take a beating.
+Go to the [cadfiles directory](https://github.com/mayorquinmachines/LitterBug_donkey/tree/dev/cadfiles) of this repo and download the roll bar cage stl files (front and back) to print. They should take ~3-4 hours for the front piece, 2-3 hours for the back so we recommend printing overnight. We also recommend printing with supports for the front piece, skip it for the back piece. PETG is a good choice for the filament as it can take a beating.
 
-You'll notice that there are some slits on the sides and tops of the roll bars. You can squeeze the solar panel and acrylic panels in these slits if you've chosen to go with these components. You should now have a body that looks like this:
+You'll notice that there are some slits on the sides and tops of the roll bars. You can squeeze the solar panel and acrylic panels in these slits if you've chosen to go with these components. To secure the components even more, you can squeeze some silicone in the slits. You should now have a body that looks like this:
 
 ![acrylic solar top](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/top_acrylic_solar.png?raw=true)
 
@@ -109,11 +109,13 @@ and like this:
 
 ![inside acrylic solar top](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/inside_acrylic_solar.png?raw=true)
 
-If you've skipped those pieces, you can simply bolt down each leg of the roll bars to the acrylic base. Line up the roll bars, mark the screw holes, drill, and screw in place.
+If you've skipped those pieces, you can simply bolt down each leg of the roll bars to the acrylic/cardboard base. 
 
-Next, print all the components for the scoop. The scoop file takes the longest, so save that one for overnight! Print the bumper and arms with supports. You can clean off the extra material with pliers or chisel it away with a Dremel tool.
+Line up the roll bars, mark the screw holes, drill, and screw in place.
 
-For the bumper, you may have to modify the pegs that screw onto the body to fit your car Print the bumper and arms with supports. You can clean off the extra material with pliers or chisel it away with a dremel tool.
+Next, print all the components for the scoop, which are the rest of the files in the [cadfiles directory](https://github.com/mayorquinmachines/LitterBug_donkey/tree/dev/cadfiles). The scoop file takes the longest, so save that one for overnight! Print the bumper and arms with supports. You can clean off the extra material with pliers or chisel it away with a Dremel tool.
+
+Note: regarding the bumper, you may have to modify the pegs that screw onto the body to fit your car.
 
 Remove your car's bumper and replace it with the print, using the same screws.
 
