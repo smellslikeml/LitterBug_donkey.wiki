@@ -87,6 +87,7 @@ Secure your base with all the components screwed in place onto the rc car body's
 The PCA9685 servo motor driver board is I2C controlled. Connect the VCC and GND to a ground pin and 5V pin on the pi. Connect the SDA and SCL pins to the corresponding SDA and SCL pins on the pi (GPIO Pin 2 and GPIO pin 3 respectively). Then take the two wires from the rc car and plug them into the servo board. You should use channels 0 and 1 (printed on the board). Sometimes the colors match exactly -follow that pattern if that's the case. Otherwise, the darkest color is typically the ground pin which should be matched up to the darkest color on the servo board. Plug in the 20 Kg servo into channel 2 in the same manner.
 
 ![servos](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/servo_hat_bb.png?raw=true)
+As shown above, throttle servo gets plugged to channel 0, steering servo plugged to channel 1, and scoop servo to change 2.
 
 If you've included the extra sensors, follow this wiring diagram to plug them all together.
 
