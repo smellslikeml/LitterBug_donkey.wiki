@@ -114,6 +114,10 @@ If you've skipped those pieces, you can simply bolt down each leg of the roll ba
 
 Line up the roll bars, mark the screw holes, drill, and screw in place using 3mm size screws.
 
+You'll notice the front roll bar has some mounting holes. Screw your picam of choice to the front. If your camera has lights to each side, those can be covered by the LitterBug's "eyebrows". The hole at the top is for the motion sensor if you added it. Pass the sensor underneath the roll bar and push through until the white half dome protrudes from the top. We recommend the pins of the motion sensor are facing the back roll bar so that the cables can reach your pi and breadboard a little better.
+
+![camera and motion mount](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/camera_motion_mount.jpg?raw=true)
+
 Next, print all the components for the scoop, which are the rest of the files in the [cadfiles directory](https://github.com/mayorquinmachines/LitterBug_donkey/tree/dev/cadfiles). The scoop file takes the longest, so save that one for overnight! Print the bumper and arms with supports. You can clean off the extra material with pliers or chisel it away with a Dremel tool.
 
 Note: regarding the bumper, you may have to modify the pegs that screw onto the body to fit your car.
