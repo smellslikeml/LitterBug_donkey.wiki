@@ -101,31 +101,36 @@ Download the roll bar cage stl files and print. They should take ~3-4 hours for 
 
 You'll notice that there are some slits on the sides and tops of the roll bars. You can squeeze the solar panel and acrylic panels in these slits if you've chosen to go with these components. You should now have a body that looks like this:
 
-<picture>
+![acrylic solar top](https://hackster.imgix.net/uploads/attachments/593350/top_GqQK7Y8JdE.gif)
 
-If you've skipped those pieces, you can simply bolt down each leg of the roll bars to the acrylic base. Line up the roll bars, mark the screw holes, drill, and screw in place. You should have something that looks like this:
-
-<picture>
+If you've skipped those pieces, you can simply bolt down each leg of the roll bars to the acrylic base. Line up the roll bars, mark the screw holes, drill, and screw in place.
 
 Next, print all the components for the scoop. The scoop file takes the longest, so save that one for overnight! Print the bumper and arms with supports. You can clean off the extra material with pliers or chisel it away with a Dremel tool.
 
 For the bumper, you may have to modify the pegs that screw onto the body to fit your car Print the bumper and arms with supports. You can clean off the extra material with pliers or chisel it away with a dremel tool.
 
-Remove your car's bumper and replace it with the print, using the same scews. Note, you may have to modify the pegs thatscrew onto the body to fit your car. This bumper was designed for the Everest Gen 7 sports 1/10 scale car and may not be the same for other rc cars. The 20 Kg servo will be placed in the gap between the bumper and the body's frame as shown below:
+Remove your car's bumper and replace it with the print, using the same screws.
 
-<picture>
+![screw bumper](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/screw_bumper.jpg?raw=true)
+
+Note, you may have to modify the pegs that screw onto the body to fit your car. This bumper was designed for the Everest Gen 7 sports 1/10 scale car and may not be the same for other rc cars. The 20 Kg servo will be placed in the gap between the bumper and the body's frame as shown below:
+
+![servo placement](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/servo_placement.jpg?raw=true)
 
 Each arm has a hole the size of the tabs on the hinges of the bumper. Insert the tabs and align the holes together. Screw each respective arm to its corresponding hinge tab on the bumper as shown below.
 
-<picture>
+![screw arms](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/screw_arms.jpg?raw=true)
 
-Make sure that the gaps on the elbow of each arm are facing inward toward each other - this is where you'll attach the metal rod in a moment. Screw the scoop to the ends of each arm. Now that there is some tension between each arm, cut the rod to the appropriate length (around x mm) and place it between the dips in the elbows of the arm.
+Make sure that the gaps on the elbow of each arm are facing inward toward each other - this is where you'll attach the metal rod in a moment. Screw the scoop to the ends of each arm.
 
-<picture>
+![screw scoop](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/screw_scoop.jpg?raw=true)
+
+Now that there is some tension between each arm, cut the rod to the appropriate length (around x mm) and place it between the dips in the elbows of the arm. Tie the servo to the rod like in the image below:
+
+![add rod](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/insert_rod_tie_servo.jpg?raw=true)
 
 Your end result should look something like this:
 
-<picture>
+![complete build] (https://hackster.imgix.net/uploads/attachments/620584/litterbug_1_Tzamlypkku.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
 
-Congrats! You've successfully built a LitterBug! Follow the Drive instructions to configure the software to drive your
-rover.
+Congrats! You've successfully built a LitterBug! Follow the next Drive it instructions to configure the software to drive your rover.
