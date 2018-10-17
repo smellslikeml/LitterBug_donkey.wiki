@@ -131,6 +131,6 @@ Now that there is some tension between each arm, cut the rod to the appropriate 
 
 Your end result should look something like this:
 
-![complete build] (https://hackster.imgix.net/uploads/attachments/620584/litterbug_1_Tzamlypkku.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
+![complete build](https://hackster.imgix.net/uploads/attachments/620584/litterbug_1_Tzamlypkku.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
 
 Congrats! You've successfully built a LitterBug! Follow the next Drive it instructions to configure the software to drive your rover.
