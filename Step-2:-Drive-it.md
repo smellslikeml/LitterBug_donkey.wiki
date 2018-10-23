@@ -21,3 +21,29 @@ network={
 ```
 
 Update the ssid and psk variables with your network name and password. This will help you ssh into your rover.
+Install your SD card in your rover's raspberry pi, power up, and wait for it to boot- ~1 minute or so. You'll need to find the ip address for your pi to ssh in. Our favorite way to find that is using nmap! If you're running windows, here are some [instructions](https://geek-university.com/nmap/install-nmap-on-windows/) to install nmap. If you're running OSX you can simply run in a terminal:
+```
+brew install nmap
+```
+And for Linux (Debian):
+```
+sudo apt-get install nmap  
+```
+
+After it has installed, in the terminal run:
+```
+nmap -sP 192.168.0.1/24 
+```
+or 
+```
+nmap -sP 192.168.1.1/24
+```
+depending on your local network. This will scan your local network and return a list of ip addresses for all the your connected devices. Look for the ip that matches a raspberry pi- this will be the ip you'll use to ssh.
+Try to ssh into your pi:
+```
+ssh pi@<YOUR-PI-IP>
+``` 
+Log in with the default password- "raspberry". Congrats! You've successfully connected to your pi and you're ready to move to the next step. 
+
+## Installing dependencies
+We'll need to install a couple more things to get going. 
