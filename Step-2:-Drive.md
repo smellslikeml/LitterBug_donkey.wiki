@@ -256,7 +256,7 @@ python manage.py drive --js
 ```
 This will take a few minutes to start. You'll hear your donkeycar beep and you can start wiggling the joysticks to test your scoop and steering are moving. This means you're ready to start driving!
 
-[wiggle car](https://hackster.imgix.net/uploads/attachments/577692/ezgif_com-crop_(1)_LmrhXQumhf.gif)
+![wiggle car](https://hackster.imgix.net/uploads/attachments/577692/ezgif_com-crop_(1)_LmrhXQumhf.gif)
 
 ### To start car via controller:
 Make sure your crontab includes the line
