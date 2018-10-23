@@ -10,13 +10,13 @@ First, download the image [here](https://drive.google.com/file/d/1vr4nEXLEh4xByK
 
 In case etcher has unmounted your drive after it is done, briefly remove the microSD card and plug back into your computer to read. On the drive, open the boot directory. Make a new empty file called ssh and save it in this directory. Next, make another new file called wpa_supplicant.conf and paste the following:
 
-`
+```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 network={
     ssid="YOUR_NETWORK_NAME"
     psk="YOUR_PASSWORD"
     key_mgmt=WPA-PSK
-}`
+}```
 
 Update the ssid and psk variables with your network name and password. This will help you ssh into your rover.
