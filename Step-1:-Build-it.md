@@ -44,7 +44,7 @@ _(more expensive but excellent throttle control)_
 
 The most important part to keep in mind is the car's ESC. Make sure it is a brushed ESC that takes the standard RC 3-pin control signal (RC PWM style). If you choose to go with a more affordable body, you can upgrade the ESC to a crawler ESC like [this one](https://www.redcat.toys/Redcat-Racing-HX-1040-CRAWLER-Electronic-Speed-Con-p/HX-1040-CRAWLER.htm) to benefit from improved throttle control.
 
-## Step 1: Prepping the car body
+## Prepping the car body
 
 **For acrylic panel:**
 Cut the 12X12 panel into three pieces- one large piece in the center and two equal sized slivers on each end like shown in the picture below. The slivers will be used for side panels to protect the electronics from the environment. If you got the solar power extras, you can use the solar panel width to measure the width of the base panel. The exact dimensions of each piece should be:
@@ -82,7 +82,7 @@ With a marker, map out where the screwholes should go and drill. We recommend pl
 
 Secure your base with all the components screwed in place onto the rc car body's pegs with the hairpin like pins you removed earlier. To get all the components ready to wire, we glued on a tiny breadboard in a corner of the base. 
 
-## Step 2: Wiring
+## Wiring
 
 The PCA9685 servo motor driver board is I2C controlled. Connect the VCC and GND to a ground pin and 5V pin on the pi. Connect the SDA and SCL pins to the corresponding SDA and SCL pins on the pi (GPIO Pin 2 and GPIO pin 3 respectively). Then take the two wires from the rc car and plug them into the servo board. You should use channels 0 and 1 (printed on the board). Sometimes the colors match exactly -follow that pattern if that's the case. Otherwise, the darkest color is typically the ground pin which should be matched up to the darkest color on the servo board. Plug in the 20 Kg servo into channel 2 in the same manner.
 
@@ -98,7 +98,7 @@ Also, if you've decided to go solar for the pi, follow this diagram for solar po
 
 ![solar raspi](https://github.com/mayorquinmachines/LitterBug_donkey/blob/dev/docs/assets/build_hardware/solar_raspi.jpg?raw=true)
 
-## Step 3: 3D printed components
+## 3D printed components
 
 Go to the [cadfiles directory](https://github.com/mayorquinmachines/LitterBug_donkey/tree/dev/cadfiles) of this repo and download the roll bar cage stl files (front and back) to print. They should take ~3-4 hours for the front piece, 2-3 hours for the back so we recommend printing overnight. We also recommend printing with supports for the front piece, skip it for the back piece. PETG is a good choice for the filament as it can take a beating.
 
