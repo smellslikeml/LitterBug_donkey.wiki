@@ -17,6 +17,7 @@ network={
     ssid="YOUR_NETWORK_NAME"
     psk="YOUR_PASSWORD"
     key_mgmt=WPA-PSK
-}```
+}
+```
 
 Update the ssid and psk variables with your network name and password. This will help you ssh into your rover.
