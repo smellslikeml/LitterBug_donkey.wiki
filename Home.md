@@ -8,4 +8,3 @@ Drive the LitterBug manually to practice and train it to pick up trash and deplo
 
 To recreate this project, follow this wiki guide.
 
-_Still under construction! :)_
