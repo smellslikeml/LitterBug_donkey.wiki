@@ -104,10 +104,8 @@ cd donkeycar
 ```
 Move a few directories and files to your home directory 
 ```
-mv mycar ../
-mv start ../
-mv sensor_scripts ../
-mv sensors ../
+mv car/* ../
+rmdir car
 ```
 now run 
 ```
