@@ -280,7 +280,7 @@ We've configured the controller to give you as much control as possible. Here is
 * dpad right - Decrease steering scale
 * Start - Toggle constant throttle. Sets to max throttle (modified by X and Triangle).
 * Select - Start rover for training (press again to stop training)
-* L1 - Start rover with trashpilot (press again to stop trashpilot)
+
 
 It takes a little while to get a hang of all the controls, so practice before you start collecting data. You can change the max throttle and max steering and scoop angles by editing the config file `/home/pi/mycar/config.py`. 
 When you are ready to collect samples to train a trashpilot, you can also go back to that config file `/home/pi/mycar/config.py` and change the `AUTO_RECORD_ON_THROTTLE` variable to `True`. This will record training data as soon as you press the throttle button when starting your rover.
