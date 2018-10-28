@@ -10,7 +10,7 @@ scp -r pi@192.168.4.1:/home/pi/mycar /path/on/your/computer
 
 You'll need to install our version of the donkeycar library as well on your computer
 ```
-pip install -e donkeycar
+pip install -e .[donkeycar]
 ```
 
 ## Curating data
