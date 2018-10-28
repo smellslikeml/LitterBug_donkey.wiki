@@ -10,6 +10,7 @@ This guide is a modification of the original [donkeycar build docs](https://docs
 * RC car (more on that below)
 * [PS3 SixAxis controller](https://www.amazon.com/Sony-Playstation-Dualshock-Controller-Black-3/dp/B00CUKPSGO/ref=sr_1_5?ie=UTF8&qid=1538846788&sr=8-5&keywords=ps3+sixaxis+wireless+controller)
 * [20KG servo](https://www.amazon.com/gp/product/B073F92G2S/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* RGB LED (1) plus 330 ohm resistors (3) 
 
 
 **Solar Power (Optional):**
