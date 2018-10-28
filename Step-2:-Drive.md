@@ -110,7 +110,7 @@ rmdir car
 now run 
 ```
 cd
-pip install -e donkeycar
+pip install -e .[donkeycar]
 ```
 This will install our modifications to the original donkeycar library that work for the LitterBug. The mycar directory contains all the files your rover needs to drive and train.
 
