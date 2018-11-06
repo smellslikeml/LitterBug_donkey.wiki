@@ -17,7 +17,7 @@ sudo pip3 install -e /path/to/LitterBug_donkey/
 ## Curating data
 All of the training data you've accumulated will be stored in the `/path/to/mycar/tub` directory. This entails photo images and json files. Sometimes json files can become corrupted or not be written correctly to file, resulting in empty files. We recommend you try to delete any empty json files you run into. Here's a handy command that can help you find corrupted files:
 ```
-donkey tubcheck /path/to/mycar/tub [--fix]
+donkey tubcheck /path/to/mycar/tub --fix
 ```
 
 ## Training
