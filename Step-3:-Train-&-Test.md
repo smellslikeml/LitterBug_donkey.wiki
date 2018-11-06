@@ -5,12 +5,13 @@ This guide will help you train your first trashpilot after collecting plenty of 
 Since the raspberry pi is very low specs, training is done on your regular computer. First, you'll want to copy the files necessary for training from your pi onto your computer.
 ```
 scp -r pi@192.168.4.1:/home/pi/mycar /path/on/your/computer
-scp -r pi@192.168.4.1:/home/pi/mycar /path/on/your/computer
 ```
 
 You'll need to install our version of the donkeycar library as well on your computer
 ```
-pip install -e .[donkeycar]
+#In your home directory
+git clone https://github.com/smellslikeml/LitterBug_donkey.git
+sudo pip3 install -e /path/to/LitterBug_donkey/
 ```
 
 ## Curating data
